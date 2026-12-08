@@ -14,7 +14,10 @@
 
 # Unity Generated Solution files
 /*.sln
+/*.slnx
 /*.csproj
+*.gen.csproj
+*.Analyzers.gen.props
 
 # Visual Studio DB
 /.vs/
